@@ -104,7 +104,7 @@ PpChecklist >> itemsGtViewOn: aView [
 	^ aView list
 		title: 'Items';
 		items: [ self items ];
-		yourself
+		actionUpdateButton
 ]
 
 { #category : 'adding' }
