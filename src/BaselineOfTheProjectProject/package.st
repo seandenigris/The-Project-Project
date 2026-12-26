@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfTheProjectProject }
+Package { #name : 'BaselineOfTheProjectProject' }

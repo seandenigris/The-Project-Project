@@ -1,6 +1,6 @@
-Extension { #name : #MetacelloResolveProjectUpgrade }
+Extension { #name : 'MetacelloResolveProjectUpgrade' }
 
-{ #category : #'*BaselineOfTheProjectProject' }
+{ #category : '*BaselineOfTheProjectProject' }
 MetacelloResolveProjectUpgrade >> theProjectProjectResolve [
 	
 	| urlStrings |

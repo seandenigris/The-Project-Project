@@ -1,15 +1,16 @@
 Class {
-	#name : #BaselineOfTheProjectProject,
-	#superclass : #BaselineOf,
-	#category : #BaselineOfTheProjectProject
+	#name : 'BaselineOfTheProjectProject',
+	#superclass : 'BaselineOf',
+	#category : 'BaselineOfTheProjectProject',
+	#package : 'BaselineOfTheProjectProject'
 }
 
-{ #category : #testing }
+{ #category : 'testing' }
 BaselineOfTheProjectProject class >> isDynabook [
 	^ true
 ]
 
-{ #category : #baselines }
+{ #category : 'baselines' }
 BaselineOfTheProjectProject >> baseline: spec [
 	<baseline>
 
@@ -55,7 +56,7 @@ BaselineOfTheProjectProject >> baseline: spec [
 		spec package: #'ProjectProject-GToolkit' with: [ spec requires: #(#'ObjectiveLepiter' #'ProjectProject') ] ]
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 BaselineOfTheProjectProject >> customProjectAttributes [
 
 	^ self isGTImage
@@ -65,9 +66,7 @@ BaselineOfTheProjectProject >> customProjectAttributes [
 	"This is just for code generation purposes. To have an effect, it needs to be on the instance-side, but that could hide problems in other baselines because DeNigrisPreferences is not guaranteed to be loaded"
 ]
 
-{ #category : #testing }
+{ #category : 'testing' }
 BaselineOfTheProjectProject >> isGTImage [
-	
-	^ RPackageOrganizer default packageNames anySatisfy: [ :pn | pn beginsWith: 'Lepiter-' ].
-	"Implementation note: used to check for GToolkit prefix, but P7 has a GToolkit-Examples package. Lepiter, OTOH, could only be loaded in a GT image"
+	^ Smalltalk globals hasClassNamed: #GtWorld
 ]
